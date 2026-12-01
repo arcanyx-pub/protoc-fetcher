@@ -101,7 +101,7 @@ fn download_protoc(protoc_dir: &Path, release_name: &str, version: &str) -> anyh
         bail!("Extracted protoc archive, but could not find bin/protoc!");
     }
 
-    println!("protoc installed successfully: {:?}", &protoc_path);
+    println!("protoc installed successfully: {:?}", protoc_path);
     Ok(())
 }
 
