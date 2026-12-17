@@ -88,7 +88,7 @@ fn download_protoc(protoc_dir: &Path, release_name: &str, version: &str) -> anyh
 
     fs::create_dir_all(protoc_dir)?;
     let cursor = Cursor::new(response.bytes()?);
-    zip_extract::extract(cursor, protoc_dir, false)?;
+    zip::ZipArchive::new(cursor)?.extract(protoc_dir)?;
     println!("Extracted archive.");
 
     #[cfg(unix)]

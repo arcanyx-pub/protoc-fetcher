@@ -13,9 +13,9 @@ repository = "https://github.com/arcanyx-pub/protoc-fetcher"
 version = "0.1.2"
 
 [dependencies]
-anyhow = "1.0.81"
-reqwest = { version = "0.12.20", features = ["blocking"] }
-zip-extract = { version = "0.4.0", features = ["deflate"] }
+anyhow = "1"
+reqwest = { version = "0.13", features = ["blocking"] }
+zip = { version = "9.0.5", features = ["deflate-flate2-zlib-rs"] }
 
 [dev-dependencies]
 tonic-build = "0.13.1"
